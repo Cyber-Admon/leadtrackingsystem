@@ -1,0 +1,4 @@
+undetected-chromedriver
+selenium-stealth
+psycopg2-binary
+python-dotenv
